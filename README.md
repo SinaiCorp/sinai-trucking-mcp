@@ -24,9 +24,13 @@ Write action: `submit_project_inquiry`. Discover the current input schema with `
 
 The same records are published at https://sinaicorp.com/agent-content/credentials.json and explained at https://sinaicorp.com/trucking/certifications/. SBE certification is not NCDOT prequalification, a project approval or a contract award. Status is subject to continued eligibility and verification through the issuing authorities.
 
-## Fleet
+## Fleet & Operational Capacity
 
-Owned fleet: 5 Mack Granite GU713 dump trucks. Independent partner carriers (not owned by Sinai) can be coordinated for added capacity or specific axle configurations. No live availability is published; dispatch confirms committed trucks for each project.
+Sinai Trucking Solutions operates a dedicated fleet of 5 Mack Granite GU713 dump trucks, supported by an independent carrier network that enables scalable hauling capacity for large-scale infrastructure projects.
+
+Fleet configurations and truck allocations are coordinated according to project requirements, hauling volumes, and operational schedules. Additional capacity can be arranged to support long-term contracts and high-demand operations.
+
+Project-specific capacity and scheduling are confirmed directly with our dispatch team.
 
 ## Changelog
 
