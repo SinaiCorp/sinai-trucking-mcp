@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.sinaicorp/trucking",
+  "title": "Sinai Trucking Solutions",
+  "description": "North Carolina dump truck hauling, project review and consent-based inquiry submission.",
+  "repository": {
+    "url": "https://github.com/SinaiCorp/sinai-trucking-mcp",
+    "source": "github"
+  },
+  "version": "1.4.3",
+  "websiteUrl": "https://sinaicorp.com/trucking/",
+  "icons": [
+    {
+      "src": "https://sinaicorp.com/sinai-logo.jpg",
+      "mimeType": "image/jpeg"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sinaicorp.com/mcp"
+    }
+  ]
+}
